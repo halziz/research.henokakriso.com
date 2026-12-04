@@ -1,0 +1,48 @@
+{
+  "updated": "2026-11-30",
+  "note": "All three entries are demonstration articles. They are not peer-reviewed publications and do not report empirical results.",
+  "articles": [
+    {
+      "id": "embedded-systems-ethiopia",
+      "title": "Embedded Systems Development Opportunities for Local Technology Innovation in Ethiopia",
+      "url": "articles/sample-research/embedded-systems-ethiopia.html",
+      "abstract": "A demonstration article outlining how local embedded systems capability could be studied, taught and applied in Ethiopian engineering contexts. The article proposes a research agenda without claiming measured outcomes.",
+      "category": "Embedded Systems",
+      "keywords": ["embedded systems", "Ethiopia", "engineering education", "local innovation"],
+      "status": "Sample article / demonstration content",
+      "date": null,
+      "readingTime": "8 min",
+      "author": "Henok Arega Akriso",
+      "image": "assets/images/hero-circuit.webp",
+      "featured": true
+    },
+    {
+      "id": "lightweight-network-threat-monitoring",
+      "title": "A Practical Framework for Lightweight Network Threat Monitoring",
+      "url": "articles/sample-research/lightweight-network-threat-monitoring.html",
+      "abstract": "A conceptual framework for observing small network environments with limited hardware and staff. It describes design questions and a possible monitoring pipeline, not a completed deployment.",
+      "category": "Cybersecurity",
+      "keywords": ["network monitoring", "threat detection", "small networks", "security operations"],
+      "status": "Sample article / demonstration content",
+      "date": null,
+      "readingTime": "9 min",
+      "author": "Henok Arega Akriso",
+      "image": "assets/images/network-switch.webp",
+      "featured": false
+    },
+    {
+      "id": "offline-ai-assisted-learning",
+      "title": "Offline AI-Assisted Learning Systems for Resource-Constrained Educational Environments",
+      "url": "articles/sample-research/offline-ai-assisted-learning.html",
+      "abstract": "A design-oriented demonstration article about local, offline learning support in environments with intermittent connectivity. It focuses on architecture, constraints and evaluation questions.",
+      "category": "Artificial Intelligence",
+      "keywords": ["offline AI", "education technology", "local deployment", "resource constraints"],
+      "status": "Sample article / demonstration content",
+      "date": null,
+      "readingTime": "8 min",
+      "author": "Henok Arega Akriso",
+      "image": "assets/images/ai-digital-human.webp",
+      "featured": false
+    }
+  ]
+}

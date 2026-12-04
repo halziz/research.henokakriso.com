@@ -1,0 +1,17 @@
+{
+  "updated": "2026-11-30",
+  "authors": [
+    {
+      "id": "henok-arega-akriso",
+      "name": "Henok Arega Akriso",
+      "alias": "SERGIO",
+      "role": "Computer Scientist / Embedded Systems Engineer",
+      "bio": "Ethiopian computer scientist and embedded systems engineer interested in secure systems, local technology capability, intelligent systems and applied engineering research. This research site is an early demonstration archive.",
+      "links": [
+        { "label": "Main portfolio", "url": "https://henokakriso.com" },
+        { "label": "GitHub", "url": "https://github.com/henokakriso" },
+        { "label": "LinkedIn", "url": "https://www.linkedin.com/in/henokakriso/" }
+      ]
+    }
+  ]
+}

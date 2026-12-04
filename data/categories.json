@@ -1,0 +1,14 @@
+{
+  "updated": "2026-11-30",
+  "categories": [
+    { "id": "embedded-systems", "label": "Embedded Systems", "description": "Microcontrollers, electronics, firmware and hardware-software interaction." },
+    { "id": "cybersecurity", "label": "Cybersecurity", "description": "Threat detection, network visibility, defensive systems and security operations." },
+    { "id": "computer-science", "label": "Computer Science", "description": "Systems, software architecture, computing education and infrastructure." },
+    { "id": "artificial-intelligence", "label": "Artificial Intelligence", "description": "Applied intelligence, local models, computer vision and automation." },
+    { "id": "robotics", "label": "Robotics", "description": "Control, sensing, autonomous platforms and embedded robotics." },
+    { "id": "drone-systems", "label": "Drone Systems", "description": "Flight systems, embedded control and autonomous aerial research." },
+    { "id": "computer-vision", "label": "Computer Vision", "description": "Image understanding, recognition and visual inference." },
+    { "id": "digital-infrastructure", "label": "Digital Infrastructure", "description": "Public-interest systems, networks and digital service delivery." },
+    { "id": "ethiopian-technology", "label": "Ethiopian Technology", "description": "Local capability, appropriate technology and engineering development." }
+  ]
+}
