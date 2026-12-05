@@ -1,17 +1,17 @@
 :root {
-  --paper: #f5f5f2;
-  --paper-2: #e8e8e5;
-  --ink: #202020;
-  --ink-2: #4f4f4b;
-  --ink-3: #6e6e68;
-  --line: #dadad5;
-  --line-strong: #a9a9a2;
-  --red: #c9252b;
-  --red-dark: #a91f24;
-  --red-light: #e4585d;
-  --green: #171717;
-  --on-dark: #f0f0ec;
-  --on-dark-2: #b4b4ae;
+  --paper: #d5d1c8;
+  --paper-2: #cbc6bc;
+  --ink: #362f28;
+  --ink-2: #574f45;
+  --ink-3: #756b5e;
+  --line: rgba(54, 47, 40, 0.16);
+  --line-strong: #a5a3a2;
+  --red: #91806c;
+  --red-dark: #7d6e5c;
+  --red-light: #a8967f;
+  --green: #362f28;
+  --on-dark: #d5d1c8;
+  --on-dark-2: #a5a3a2;
   --font-serif: "Playfair Display", Georgia, serif;
 }
 
@@ -134,13 +134,21 @@ body {
 }
 
 .featured {
-  background: #fff;
+  background: var(--paper-2);
   border-color: var(--line);
-  box-shadow: 0 22px 60px rgba(32, 32, 32, 0.06);
+  box-shadow: 0 22px 60px rgba(54, 47, 40, 0.08);
+}
+
+.featured-media {
+  background: var(--ink);
 }
 
 .featured-media img {
   filter: grayscale(0.25) contrast(1.04);
+}
+
+.featured-media .label {
+  color: var(--on-dark);
 }
 
 .latest-item:hover,
@@ -325,4 +333,64 @@ body {
   .closing-brand {
     font-size: clamp(4.4rem, 24vw, 8rem);
   }
+}
+
+/* ---------- Shared ecosystem palette ---------- */
+
+.nav {
+  background: rgba(213, 209, 200, 0.94);
+}
+
+.featured,
+.category-card,
+.author-block,
+.search-wrap,
+.figure {
+  background: var(--paper-2);
+}
+
+.figure-node:not(.figure-node--accent) {
+  background: var(--paper-2);
+}
+
+.featured {
+  box-shadow: 0 22px 60px rgba(54, 47, 40, 0.08);
+}
+
+.latest-item:hover,
+.latest-item:focus-visible {
+  background: rgba(145, 128, 108, 0.08);
+}
+
+.archive-item:hover {
+  background: rgba(145, 128, 108, 0.06);
+}
+
+.callout {
+  background: rgba(145, 128, 108, 0.08);
+}
+
+.code-block {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.code-block .code-label {
+  color: var(--on-dark-2);
+}
+
+.closing {
+  background:
+    radial-gradient(circle at 78% 12%, rgba(145, 128, 108, 0.18), transparent 30%),
+    var(--ink);
+  color: var(--on-dark);
+}
+
+.closing-simple {
+  border-top-color: rgba(213, 209, 200, 0.16);
+}
+
+.featured-media img,
+.article-image img {
+  filter: saturate(0.78) contrast(1.03) sepia(0.08);
 }

@@ -9,6 +9,7 @@
     { "id": "drone-systems", "label": "Drone Systems", "description": "Flight systems, embedded control and autonomous aerial research." },
     { "id": "computer-vision", "label": "Computer Vision", "description": "Image understanding, recognition and visual inference." },
     { "id": "digital-infrastructure", "label": "Digital Infrastructure", "description": "Public-interest systems, networks and digital service delivery." },
-    { "id": "ethiopian-technology", "label": "Ethiopian Technology", "description": "Local capability, appropriate technology and engineering development." }
+    { "id": "ethiopian-technology", "label": "Ethiopian Technology", "description": "Local capability, appropriate technology and engineering development." },
+    { "id": "applied-engineering-education", "label": "Applied Engineering Education", "description": "Teaching, learning and practical engineering capability." }
   ]
 }

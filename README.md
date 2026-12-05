@@ -48,10 +48,10 @@ Do not remove the demonstration notices or the `noindex` directive until the art
 ## Local preview
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server 8124
 ```
 
-Open `http://localhost:8000/` from this folder.
+Open `http://localhost:8124/` from this folder.
 
 ## Deployment
 
